@@ -1,0 +1,30 @@
+{
+  "design_system": {
+    "name": "KIDDY - Детский образовательный центр",
+    "colors": {
+      "primary": { "orange": "#F4A261", "dark_orange": "#E76F51", "light_orange": "#F9C17A" },
+      "secondary": { "teal": "#2A9D8F", "light_teal": "#6BBFB0" },
+      "background": { "white": "#FFFFFF", "light_gray": "#F8F9FA", "warm_beige": "#FFF8ED" },
+      "accent": { "yellow": "#E9C46A", "dark_blue": "#264653" },
+      "text": { "dark": "#2D3E50", "gray": "#6C757D", "light": "#FFFFFF" }
+    },
+    "typography": {
+      "headings": { "font_family": "'Poppins', 'Comic Neue', sans-serif", "weights": { "bold": 700, "semi_bold": 600, "medium": 500 }, "h1": { "size": "48px", "line_height": "1.2", "color": "#2D3E50" }, "h2": { "size": "36px", "line_height": "1.3", "color": "#2D3E50" }, "h3": { "size": "24px", "line_height": "1.4", "color": "#2D3E50" } },
+      "body": { "font_family": "'Inter', 'Open Sans', sans-serif", "regular": { "size": "16px", "line_height": "1.5", "color": "#6C757D" }, "small": { "size": "14px", "line_height": "1.4", "color": "#6C757D" } },
+      "buttons": { "font_family": "'Poppins', sans-serif", "size": "16px", "weight": 600 }
+    },
+    "spacing": { "base_unit": "8px", "xs": "4px", "sm": "8px", "md": "16px", "lg": "24px", "xl": "32px", "xxl": "48px", "xxxl": "64px" },
+    "border_radius": { "small": "8px", "medium": "16px", "large": "24px", "round": "50%", "pill": "40px" },
+    "shadows": { "card": "0 10px 30px rgba(0, 0, 0, 0.08)", "hover": "0 20px 40px rgba(0, 0, 0, 0.12)", "button": "0 4px 12px rgba(244, 162, 97, 0.3)" },
+    "layout": { "container_width": "1200px", "container_padding": "20px", "grid_gap": "30px", "header_height": "80px" },
+    "components": {
+      "button": { "primary": { "background": "#F4A261", "color": "#FFFFFF", "padding": "12px 28px", "border_radius": "40px", "hover_background": "#E76F51" }, "secondary": { "background": "transparent", "color": "#2A9D8F", "border": "2px solid #2A9D8F", "padding": "10px 26px", "border_radius": "40px" } },
+      "card": { "background": "#FFFFFF", "border_radius": "24px", "padding": "24px", "shadow": "0 10px 30px rgba(0, 0, 0, 0.08)", "hover_effect": "transform: translateY(-5px)" },
+      "navbar": { "background": "#FFFFFF", "links_color": "#2D3E50", "links_hover": "#F4A261", "padding": "20px 0" },
+      "hero_section": { "background": "#FFF8ED", "padding": "80px 0" }
+    },
+    "icons": { "style": "rounded_line", "size": { "small": "20px", "medium": "24px", "large": "32px" }, "color": "#F4A261" },
+    "breakpoints": { "mobile": "576px", "tablet": "768px", "desktop": "992px", "wide": "1200px" },
+    "animations": { "transition_duration": "0.3s", "transition_timing": "ease-in-out", "hover_scale": "1.05" }
+  }
+}

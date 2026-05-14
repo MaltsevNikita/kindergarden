@@ -1,26 +1,50 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary-orange: #F4A261;
+  --color-primary-dark: #E76F51;
+  --color-primary-light: #F9C17A;
+  --color-secondary-teal: #2A9D8F;
+  --color-secondary-light: #6BBFB0;
+  --color-bg-white: #FFFFFF;
+  --color-bg-light: #F8F9FA;
+  --color-bg-warm: #FFF8ED;
+  --color-accent-yellow: #E9C46A;
+  --color-accent-dark: #264653;
+  --color-text-dark: #2D3E50;
+  --color-text-gray: #6C757D;
+  --color-text-light: #FFFFFF;
+
+  --font-heading: 'Poppins', 'Comic Neue', sans-serif;
+  --font-body: 'Inter', 'Open Sans', sans-serif;
+  --font-button: 'Poppins', sans-serif;
+
+  --radius-small: 8px;
+  --radius-medium: 16px;
+  --radius-large: 24px;
+  --radius-pill: 40px;
+
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 20px 40px rgba(0, 0, 0, 0.12);
+  --shadow-button: 0 4px 12px rgba(244, 162, 97, 0.3);
+
+  --breakpoint-mobile: 576px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 992px;
+  --breakpoint-wide: 1200px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: var(--color-text-gray);
+  background-color: var(--color-bg-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-text-dark);
 }
