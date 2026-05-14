@@ -5,7 +5,7 @@ import { programs } from '@/data/programs';
 import ProgramCard from '@/components/programs/ProgramCard';
 
 export const metadata: Metadata = {
-  title: 'Программы — KIDDY',
+  title: 'Программы — Планета детства',
   description: 'Образовательные программы для детей от 1.5 до 7 лет: раннее развитие, подготовка к школе, творчество, спорт, английский язык.',
 };
 

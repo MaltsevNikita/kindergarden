@@ -39,7 +39,7 @@ export default function WhyUs() {
     <section className="py-16 md:py-20 lg:py-24">
       <Container>
         <div className="text-center mb-12">
-          <p className="text-primary-orange font-semibold text-lg mb-2 font-heading">Почему KIDDY</p>
+          <p className="text-primary-orange font-semibold text-lg mb-2 font-heading">Почему Планета детства</p>
           <h2 className="text-3xl md:text-4xl font-bold text-text-dark leading-tight mb-4">
             Почему родители выбирают нас
           </h2>

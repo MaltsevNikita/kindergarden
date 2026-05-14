@@ -5,7 +5,7 @@ import { team } from '@/data/team';
 import { Target, Eye, Heart } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'О нас — KIDDY',
+  title: 'О нас — Планета детства',
   description: 'Узнайте о нашем детском образовательном центре, миссии и команде педагогов.',
 };
 
@@ -35,7 +35,7 @@ export default function AboutPage() {
           <div className="text-center mb-4">
             <p className="text-primary-orange font-semibold text-lg mb-2 font-heading">О нас</p>
             <h1 className="text-4xl md:text-5xl font-bold text-text-dark leading-tight">
-              Детский образовательный центр KIDDY
+              Детский образовательный центр Планета детства
             </h1>
           </div>
         </Container>

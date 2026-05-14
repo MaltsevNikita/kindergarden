@@ -12,12 +12,12 @@ export default function Navbar() {
   const pathname = usePathname();
 
   return (
-    <header className="bg-white sticky top-0 z-50 shadow-sm" style={{ padding: '20px 0' }}>
+    <header className="bg-white sticky top-0 z-50 shadow-sm py-4 md:py-5">
       <Container>
         <div className="flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 font-heading font-bold text-2xl text-primary-dark no-underline">
+          <Link href="/" className="flex items-center gap-1.5 sm:gap-2 font-heading font-bold text-xl sm:text-2xl text-primary-dark no-underline">
             <span className="text-primary-orange text-3xl">✦</span>
-            KIDDY
+            Планета детства
           </Link>
 
           <nav className="hidden lg:flex items-center gap-8">

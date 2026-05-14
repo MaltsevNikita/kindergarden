@@ -5,8 +5,8 @@ import ContactForm from '@/components/contacts/ContactForm';
 import ContactInfo from '@/components/contacts/ContactInfo';
 
 export const metadata: Metadata = {
-  title: 'Контакты — KIDDY',
-  description: 'Свяжитесь с детским образовательным центром KIDDY. Запись на экскурсию, консультация, вопросы.',
+  title: 'Контакты — Планета детства',
+  description: 'Свяжитесь с детским образовательным центром Планета детства. Запись на экскурсию, консультация, вопросы.',
 };
 
 export default function ContactsPage() {
@@ -41,7 +41,7 @@ export default function ContactsPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="KIDDY на карте"
+                  title="Планета детства на карте"
                 />
               </div>
             </div>

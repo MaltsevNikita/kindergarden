@@ -16,7 +16,7 @@ const info = [
   {
     icon: Mail,
     title: 'Email',
-    content: 'info@kiddy.center',
+    content: 'info@planetadetstva.center',
     description: 'Ответим в течение дня',
   },
   {

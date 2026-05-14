@@ -83,10 +83,10 @@ export default function GalleryGrid() {
 
           <button
             onClick={prevLightbox}
-            className="absolute left-4 text-white hover:text-primary-orange transition-colors z-10"
+            className="absolute left-2 sm:left-4 text-white hover:text-primary-orange transition-colors z-10"
             aria-label="Предыдущее"
           >
-            <ChevronLeft size={40} />
+            <ChevronLeft size={28} />
           </button>
 
           <div className="relative max-w-3xl w-full aspect-square">
@@ -103,10 +103,10 @@ export default function GalleryGrid() {
 
           <button
             onClick={nextLightbox}
-            className="absolute right-4 text-white hover:text-primary-orange transition-colors z-10"
+            className="absolute right-2 sm:right-4 text-white hover:text-primary-orange transition-colors z-10"
             aria-label="Следующее"
           >
-            <ChevronRight size={40} />
+            <ChevronRight size={28} />
           </button>
 
           <div className="absolute bottom-4 right-4 text-white/60 text-sm z-10">

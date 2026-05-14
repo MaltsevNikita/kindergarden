@@ -5,8 +5,8 @@ import { blogPosts } from '@/data/blog';
 import BlogCard from '@/components/blog/BlogCard';
 
 export const metadata: Metadata = {
-  title: 'Новости — KIDDY',
-  description: 'Новости и полезные статьи детского образовательного центра KIDDY.',
+  title: 'Новости — Планета детства',
+  description: 'Новости и полезные статьи детского образовательного центра Планета детства.',
 };
 
 export default function BlogPage() {

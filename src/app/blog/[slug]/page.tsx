@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) return {};
   return {
-    title: `${post.title} — KIDDY`,
+    title: `${post.title} — Планета детства`,
     description: post.excerpt,
   };
 }

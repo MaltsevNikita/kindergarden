@@ -4,8 +4,8 @@ import Section from '@/components/ui/Section';
 import GalleryGrid from '@/components/gallery/GalleryGrid';
 
 export const metadata: Metadata = {
-  title: 'Галерея — KIDDY',
-  description: 'Фотогалерея детского образовательного центра KIDDY.',
+  title: 'Галерея — Планета детства',
+  description: 'Фотогалерея детского образовательного центра Планета детства.',
 };
 
 export default function GalleryPage() {

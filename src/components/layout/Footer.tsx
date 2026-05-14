@@ -7,11 +7,11 @@ export default function Footer() {
   return (
     <footer className="bg-accent-dark text-white pt-16 pb-8">
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-12">
           <div>
             <div className="flex items-center gap-2 mb-4">
               <span className="text-primary-orange text-3xl">✦</span>
-              <span className="font-heading font-bold text-2xl text-white">KIDDY</span>
+              <span className="font-heading font-bold text-2xl text-white">Планета детства</span>
             </div>
             <p className="text-gray-300 text-sm leading-relaxed">
               Детский образовательный центр. Создаём счастливое детство и готовим детей к успешному будущему.
@@ -53,7 +53,7 @@ export default function Footer() {
               </a>
               <a href="mailto:info@kiddy.center" className="flex items-center gap-2 text-gray-300 hover:text-primary-orange transition-colors text-sm no-underline">
                 <Mail size={16} className="text-primary-orange flex-shrink-0" />
-                info@kiddy.center
+info@planetadetstva.center
               </a>
               <div className="flex items-start gap-2 text-gray-300 text-sm">
                 <MapPin size={16} className="text-primary-orange flex-shrink-0 mt-0.5" />
@@ -82,7 +82,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-6 text-center text-gray-400 text-sm">
-          © {new Date().getFullYear()} KIDDY — Детский образовательный центр. Все права защищены.
+          © {new Date().getFullYear()} Планета детства — Детский образовательный центр. Все права защищены.
         </div>
       </Container>
     </footer>
